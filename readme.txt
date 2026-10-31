@@ -4,7 +4,7 @@ Tags: testimonials, customer reviews, social proof, testimonial block, review ca
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.1.1
+Stable tag: 2.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -150,6 +150,10 @@ No data from your site is sent to the service; only public demo files (JSON and 
 
 == Changelog ==
 
+= 2.1.2 =
+* Tested with WordPress 7.1.4. No functional changes.
+* Tooling: development dependencies updated to fix a security advisory.
+
 = 2.1.1 =
 * Fixed: the carousel pause button no longer shows when autoplay can never run (reduced motion, or all slides visible) — it was a dead control lying to screen readers.
 * Fixed: testimonial nav-menu items follow the single-pages setting (no more 404 links).
@@ -218,6 +222,9 @@ No data from your site is sent to the service; only public demo files (JSON and 
 * Settings page with full theming controls, Schema.org Review markup, accessibility, RTL and a lightweight vanilla-JS carousel.
 
 == Upgrade Notice ==
+
+= 2.1.2 =
+Compatibility release for WordPress 7.1.4. No settings change needed.
 
 = 2.1.1 =
 Accessibility and small correctness fixes (pause button, menu links). No settings change needed.

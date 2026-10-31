@@ -3,7 +3,7 @@
  * Plugin Name:       Advanced Testimonial
  * Plugin URI:        https://devmonowar.github.io/advanced-testimonial/
  * Description:       Showcase customer testimonials and reviews in beautiful grids, carousels, cards and more. Lightweight, block-ready and built for social proof.
- * Version:           2.1.1
+ * Version:           2.1.2
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Monowar Hossain
@@ -23,7 +23,7 @@ defined( 'ABSPATH' ) || exit;
 // Hardcoded (not get_file_data): reading the header costs fopen + fread +
 // regex on every page load, frontend included. Keep in sync with the
 // `Version:` header above + readme.txt Stable tag + changelog on release.
-define( 'ADVANCED_TESTIMONIAL_VERSION', '2.1.1' );
+define( 'ADVANCED_TESTIMONIAL_VERSION', '2.1.2' );
 define( 'ADVANCED_TESTIMONIAL_FILE', __FILE__ );
 define( 'ADVANCED_TESTIMONIAL_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ADVANCED_TESTIMONIAL_URL', plugin_dir_url( __FILE__ ) );
