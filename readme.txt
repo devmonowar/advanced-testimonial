@@ -2,9 +2,9 @@
 Contributors: kstmonowar, ksthannan
 Tags: testimonials, customer reviews, social proof, testimonial block, review carousel
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.1.2
+Stable tag: 2.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -150,6 +150,9 @@ No data from your site is sent to the service; only public demo files (JSON and 
 
 == Changelog ==
 
+= 2.1.3 =
+* Tested with WordPress 7.2. No functional changes.
+
 = 2.1.2 =
 * Tested with WordPress 7.1.4. No functional changes.
 * Tooling: development dependencies updated to fix a security advisory.
@@ -222,6 +225,9 @@ No data from your site is sent to the service; only public demo files (JSON and 
 * Settings page with full theming controls, Schema.org Review markup, accessibility, RTL and a lightweight vanilla-JS carousel.
 
 == Upgrade Notice ==
+
+= 2.1.3 =
+Compatibility release for WordPress 7.2. No settings change needed.
 
 = 2.1.2 =
 Compatibility release for WordPress 7.1.4. No settings change needed.
